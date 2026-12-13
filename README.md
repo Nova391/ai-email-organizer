@@ -27,3 +27,11 @@ Configuration variables: `EMAIL_ORGANIZER_DB`, `GMAIL_CREDENTIALS_PATH`, `GMAIL_
 Run `python data/fetch_emails.py`, `python data/labeling_tool.py`, and then `python ml/train.py` to fetch data, label it interactively, and retrain the models.
 
 Run the test suite with `python -m unittest discover -s tests -v`.
+
+## Maintenance status
+
+Updated 13 December 2026. Maintenance/reference status; no distinct active feature assignment was verified during the portfolio review. Existing functionality is documented above, but this documentation review did not rerun product tests.
+
+- **Now:** retain the documented workflow and record reproducible defects as they are observed. Owner role: repository maintainer.
+- **Next:** triage confirmed defects with expected/actual behavior and regression acceptance criteria before assigning changes.
+- **Later:** new features require an explicit priority and scope; no new backlog or delivery date is implied.
